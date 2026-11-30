@@ -1,0 +1,19 @@
+{
+  "name": "三国幸存者 · 建安无双",
+  "short_name": "三国幸存者",
+  "description": "3D 国风三国割草肉鸽生存动作游戏：251 史实名将、16×16 战法觉醒、副将羁绊与四大地貌机关战场。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#110d0b",
+  "theme_color": "#1b1410",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

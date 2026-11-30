@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9382b"/>
+      <stop offset="100%" stop-color="#7c1812"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="22" fill="url(#bg)"/>
+  <rect x="7" y="7" width="114" height="114" rx="16" fill="none" stroke="#f0c97a" stroke-width="5"/>
+  <path d="M16 32V16h16M112 32V16H96M16 96v16h16M112 96v16H96" fill="none" stroke="#ffe7a8" stroke-width="3"/>
+  <text x="64" y="86" text-anchor="middle" font-size="68" font-family="Songti SC, STSong, SimSun, serif" font-weight="900" fill="#fff4d6">三</text>
+</svg>
